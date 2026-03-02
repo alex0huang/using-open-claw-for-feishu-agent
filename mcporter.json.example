@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "feishu-financial": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp/server.ts"],
+      "cwd": "/Users/huangjiasheng/Desktop/openclaw",
+      "env": {
+        "DASHSCOPE_API_KEY": "sk-你的DashScope_Key",
+        "AKSHARE_ENABLED": "true",
+        "PYTHON_PATH": "/Users/huangjiasheng/Desktop/openclaw/.venv/bin/python"
+      }
+    }
+  }
+}

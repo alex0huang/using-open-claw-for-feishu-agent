@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "feishu-financial": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp/server.ts"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "AKSHARE_ENABLED": "true",
+        "PYTHON_PATH": "/Users/huangjiasheng/Desktop/openclaw/.venv/bin/python"
+      }
+    }
+  }
+}
