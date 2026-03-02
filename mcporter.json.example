@@ -3,11 +3,11 @@
     "feishu-financial": {
       "command": "npx",
       "args": ["tsx", "src/mcp/server.ts"],
-      "cwd": "/Users/huangjiasheng/Desktop/openclaw",
+      "cwd": "/path/to/openclaw",
       "env": {
-        "DASHSCOPE_API_KEY": "sk-你的DashScope_Key",
+        "DASHSCOPE_API_KEY": "sk-your-dashscope-key",
         "AKSHARE_ENABLED": "true",
-        "PYTHON_PATH": "/Users/huangjiasheng/Desktop/openclaw/.venv/bin/python"
+        "PYTHON_PATH": "/path/to/openclaw/.venv/bin/python"
       }
     }
   }

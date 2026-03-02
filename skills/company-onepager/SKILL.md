@@ -1,6 +1,6 @@
 ---
 name: company-onepager
-description: 获取上市公司实时财报 One Pager（业务、财务、亮点、风险）。使用 AKShare 真实数据，支持 A 股。当用户 @机器人 并提及公司名（如比亚迪、宁德时代、贵州茅台）时使用。
+description: Get real-time financial One Pager for listed companies (business, financials, highlights, risks). Uses AKShare real data, A-shares supported. Use when user @ mentions the bot with company name (e.g. BYD, CATL, Kweichow Moutai).
 metadata:
   openclaw:
     emoji: 📊
@@ -8,48 +8,48 @@ metadata:
       bins: ["mcporter"]
 ---
 
-# 公司财报 One Pager
+# Company Financial One Pager
 
-获取上市公司**实时财报** One Pager，数据来自 AKShare（东方财富），非模型记忆。
+Get **real-time financial** One Pager for listed companies. Data from AKShare (East Money), not model memory.
 
-## 何时使用
+## When to Use
 
-✅ **必须使用** 当用户：
-- @机器人 + 公司名称（比亚迪、宁德时代、贵州茅台等）
-- 问「XX 的财报」「XX One Pager」「XX 财务摘要」
+✅ **Must use** when user:
+- @ bot + company name (BYD, CATL, Kweichow Moutai, etc.)
+- Asks "XX's financial report", "XX One Pager", "XX financial summary"
 
-❌ **不要使用** 当用户：
-- 只是闲聊、不涉及具体公司
-- 问的是美股/港股（当前仅支持 A 股）
+❌ **Do not use** when user:
+- Just chatting, no specific company
+- Asks about US/HK stocks (A-shares only for now)
 
-## 命令
-
-```bash
-mcporter call feishu-financial.get_company_onepager company_name="公司名"
-```
-
-## 示例
+## Command
 
 ```bash
-# 比亚迪
-mcporter call feishu-financial.get_company_onepager company_name=比亚迪
-
-# 宁德时代
-mcporter call feishu-financial.get_company_onepager company_name=宁德时代
-
-# 贵州茅台
-mcporter call feishu-financial.get_company_onepager company_name=贵州茅台
+mcporter call feishu-financial.get_company_onepager company_name="Company Name"
 ```
 
-## 输出格式
+## Examples
 
-返回 JSON，包含：
-- `companyName` / `stockCode`：公司名、股票代码
-- `business`：主营业务、核心产品、市场地位
-- `financial`：营收、净利润、毛利率、ROE 等（**实时数据**）
-- `highlights`：亮点
-- `risks`：风险
+```bash
+# BYD
+mcporter call feishu-financial.get_company_onepager company_name=BYD
 
-## 回复用户时
+# CATL
+mcporter call feishu-financial.get_company_onepager company_name=CATL
 
-将 JSON 转为易读的飞书消息格式，突出财务数据和亮点/风险。飞书不支持 markdown 表格，用列表呈现。
+# Kweichow Moutai
+mcporter call feishu-financial.get_company_onepager company_name=Kweichow Moutai
+```
+
+## Output Format
+
+Returns JSON with:
+- `companyName` / `stockCode`: Company name, stock code
+- `business`: Main business, core products, market position
+- `financial`: Revenue, net profit, gross margin, ROE, etc. (**real-time data**)
+- `highlights`: Highlights
+- `risks`: Risks
+
+## When Replying to User
+
+Convert JSON to readable Feishu message format, emphasize financial data and highlights/risks. Feishu doesn't support markdown tables; use lists instead.
